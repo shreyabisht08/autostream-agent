@@ -1,0 +1,28 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "description": "AI-powered video editing SaaS for content creators."
+  },
+  "pricing": {
+    "plans": [
+      {
+        "name": "Basic",
+        "price_monthly": 29,
+        "features": ["10 videos/month", "720p resolution", "Email support (48h)"]
+      },
+      {
+        "name": "Pro",
+        "price_monthly": 79,
+        "features": ["Unlimited videos", "4K resolution", "AI captions", "24/7 live support", "Multi-platform export"]
+      }
+    ]
+  },
+  "policies": {
+    "refund_policy": "No refunds after 7 days. Full refund available within first 7 days.",
+    "support": {
+      "basic_plan": "Email support, 48-hour response time.",
+      "pro_plan": "24/7 live chat and phone support."
+    },
+    "cancellation": "Cancel anytime. Access continues until end of billing period."
+  }
+}
